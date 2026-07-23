@@ -1,0 +1,19 @@
+courtyard-tables.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+family-hands.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+greek-salad.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+grilled-fish.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+hero-tables-sea.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+octopus-drying.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+raki-carafe.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+raki-carafe.jpg (ΑΝΤΙΚΑΤΑΣΤΑΣΗ 2026-07-22) — Pexels: https://www.pexels.com/photo/used-glass-cups-and-coffee-cup-on-the-table-10522898/ — Φωτογράφος: Francesco Ungaro — Pexels License (δωρεάν, εμπορική χρήση επιτρέπεται) — αντικατέστησε την παραπάνω εικόνα, η οποία έδειχνε τραπέζι πραγματικού εστιατορίου «PHILIA» με ορατό μενού (τηλέφωνο/email/όνομα προσώπου) και μπουκάλι νερού ZARO'S — ταυτότητα τρίτης επιχείρησης, ακατάλληλη για χρήση σε site άλλης ταβέρνας
+taverna-terrace.jpg — Unsplash ή Pexels — ακριβές URL μη ανακτήσιμο (λήψη από builder σε προηγούμενο τμήμα συνεδρίας)
+taverna-terrace.jpg (ΑΝΤΙΚΑΤΑΣΤΑΣΗ 2026-07-23) — Pexels: https://www.pexels.com/photo/12121558/ — Φωτογράφος: Batın Özen — Pexels License (δωρεάν, εμπορική χρήση επιτρέπεται) — αντικατέστησε την παραπάνω εικόνα, η οποία έδειχνε καθαρά την πινακίδα πραγματικής ταβέρνας «Takis ΨΑΡΟΤΑΒΕΡΝΑ / FISH RESTAURANT / SINCE 1945» πάνω σε βάρκα-ζαρντινιέρα — ταυτότητα τρίτης επιχείρησης. Η νέα εικόνα δείχνει γλάστρα με ροζ λουλούδια σε τραπέζι δίπλα στη θάλασσα, με ψαρόβαρκα (χωρίς όνομα επιχείρησης, μόνο αριθμός νηολογίου σκάφους) στο βάθος. Ενημερώθηκε το alt text· cropped στο 800x1067 του site.
+
+--- photo-pass2 (2026-07-23) — αντικατάσταση θεματικά λάθος εικόνων (θάλασσα/βάρκες/νησί) με ατμόσφαιρα αστικού μεζεδοπωλείου ---
+hero-kafeneio.jpg (αντικαθιστά hero-tables-sea.jpg) · https://www.pexels.com/photo/14365677/ · Wendy Wei · Pexels License
+hands-kouzina.jpg (αντικαθιστά family-hands.jpg) · https://www.pexels.com/photo/person-slicing-a-vegetable-on-wooden-chopping-board-5677302/ · Viktoria Slowikowska · Pexels License
+mezedes-trapezi.jpg (αντικαθιστά grilled-fish.jpg) · https://www.pexels.com/photo/13054478/ · Uğurcan Özmen · Pexels License (crop: μπουκάλι με ετικέτα εκτός κάδρου)
+mezedes-bolakia.jpg (αντικαθιστά octopus-drying.jpg) · https://www.pexels.com/photo/37328507/ · Büşra Yaman · Pexels License (crop: σήμανση χαρτοπετσέτας εκτός κάδρου· ο coder επανέκοψε 1524×2033→800×1067 απευθείας από το πηγαίο αρχείο γιατί το προ-έτοιμο crop είχε μαύρη λωρίδα-artifact ~26px στο πάνω άκρο)
+parea-trapezi.jpg (αντικαθιστά taverna-terrace.jpg) · https://www.pexels.com/photo/people-around-a-table-with-food-4262012/ · August de Richelieu · Pexels License
+esoteriko-zesto.jpg (αντικαθιστά raki-carafe.jpg) · https://www.pexels.com/photo/cozy-rustic-restaurant-interior-with-wooden-beams-30457533/ · Kate Filatova · Pexels License
+courtyard-tables.jpg, greek-salad.jpg: παραμένουν αμετάβλητα (απόφαση χρήστη) — μόνο το alt του courtyard-tables.jpg καθαρίστηκε από αναφορά θάλασσας.
